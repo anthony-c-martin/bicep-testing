@@ -12,7 +12,7 @@ license = "MIT"
 authors = [{ name = "Anthony Martin" }]
 dependencies = [
 	"anthonycmartin-bicep-rpc-client>=0.1.7",
-	"azure-mgmt-resource-deploymentstacks==1.0.0",
+	"azure-mgmt-resource-deploymentstacks==1.0.1",
 ]
 
 [project.urls]
